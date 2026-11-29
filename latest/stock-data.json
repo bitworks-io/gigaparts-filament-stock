@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-11-29T08:40:36+00:00",
-  "previousUpdatedAt": "2026-11-29T00:31:36+00:00",
+  "updatedAt": "2026-11-29T17:43:50+00:00",
+  "previousUpdatedAt": "2026-11-29T08:40:36+00:00",
   "source": "https://www.gigaparts.com",
   "lines": [
     {
@@ -35,7 +35,7 @@
           "hex": "#878787",
           "sku": "3DPF005",
           "productId": "28752",
-          "inStock": true,
+          "inStock": false,
           "price": 17.99,
           "url": "https://www.gigaparts.com/bambu-lab-pla-basic-3d-printer-filament.html?sku=3DPF005#product-28752"
         },
@@ -485,7 +485,7 @@
           "hex": "#ff8e16",
           "sku": "3DPF354",
           "productId": "33823",
-          "inStock": true,
+          "inStock": false,
           "price": 17.99,
           "url": "https://www.gigaparts.com/bambu-lab-pla-basic-3d-printer-filament.html?sku=3DPF354#product-33823"
         },
@@ -3057,7 +3057,7 @@
           "hex": "#e8102d",
           "sku": "3DPF121",
           "productId": "28863",
-          "inStock": true,
+          "inStock": false,
           "price": 17.99,
           "url": "https://www.gigaparts.com/bambu-lab-asa-3d-printer-filament.html?sku=3DPF121#product-28863"
         },
@@ -6135,13 +6135,35 @@
     "outOfStock": [
       {
         "brand": "Bambu",
-        "line": "PLA Matte",
+        "line": "ASA",
+        "group": "ASA",
+        "name": "Red (1kg, Spool)",
+        "sku": "3DPF121",
+        "productId": "28863",
+        "url": "https://www.gigaparts.com/bambu-lab-asa-3d-printer-filament.html?sku=3DPF121#product-28863",
+        "price": 17.99,
+        "inStock": false
+      },
+      {
+        "brand": "Bambu",
+        "line": "PLA Basic",
         "group": "PLA",
-        "name": "Marine Blue (1kg, Spool)",
-        "sku": "3DPF027",
-        "productId": "28774",
-        "url": "https://www.gigaparts.com/bambu-lab-pla-matte-3d-printer-filament.html?sku=3DPF027#product-28774",
-        "price": 18.99,
+        "name": "Gray (1kg, Spool)",
+        "sku": "3DPF005",
+        "productId": "28752",
+        "url": "https://www.gigaparts.com/bambu-lab-pla-basic-3d-printer-filament.html?sku=3DPF005#product-28752",
+        "price": 17.99,
+        "inStock": false
+      },
+      {
+        "brand": "Bambu",
+        "line": "PLA Basic",
+        "group": "PLA",
+        "name": "Pumpkin Orange (1kg, Spool)",
+        "sku": "3DPF354",
+        "productId": "33823",
+        "url": "https://www.gigaparts.com/bambu-lab-pla-basic-3d-printer-filament.html?sku=3DPF354#product-33823",
+        "price": 17.99,
         "inStock": false
       }
     ]
