@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-03T11:24:14+00:00",
-  "previousUpdatedAt": "2026-12-02T08:53:43+00:00",
+  "updatedAt": "2026-12-04T07:50:20+00:00",
+  "previousUpdatedAt": "2026-12-03T11:24:14+00:00",
   "source": "https://www.gigaparts.com",
   "lines": [
     {
@@ -85,7 +85,7 @@
           "hex": "#f7e6de",
           "sku": "3DPF017",
           "productId": "28764",
-          "inStock": false,
+          "inStock": true,
           "price": 17.99,
           "url": "https://www.gigaparts.com/bambu-lab-pla-basic-3d-printer-filament.html?sku=3DPF017#product-28764"
         },
@@ -185,7 +185,7 @@
           "hex": "#ffffff",
           "sku": "3DPF221",
           "productId": "32369",
-          "inStock": false,
+          "inStock": true,
           "price": 14.99,
           "url": "https://www.gigaparts.com/bambu-lab-pla-basic-3d-printer-filament.html?sku=3DPF221#product-32369"
         },
@@ -275,7 +275,7 @@
           "hex": "#3f8e43",
           "sku": "3DPF212",
           "productId": "32644",
-          "inStock": false,
+          "inStock": true,
           "price": 14.99,
           "url": "https://www.gigaparts.com/bambu-lab-pla-basic-3d-printer-filament.html?sku=3DPF212#product-32644"
         },
@@ -941,7 +941,7 @@
           "hex": "",
           "sku": "3DPF057",
           "productId": "28804",
-          "inStock": true,
+          "inStock": false,
           "price": 24.99,
           "url": "https://www.gigaparts.com/bambu-lab-pla-silk-multi-color-3d-printer-filament.html?sku=3DPF057#product-28804"
         },
@@ -1301,7 +1301,7 @@
           "hex": "#000000",
           "sku": "3DPF033",
           "productId": "28780",
-          "inStock": false,
+          "inStock": true,
           "price": 18.99,
           "url": "https://www.gigaparts.com/bambu-lab-pla-matte-3d-printer-filament.html?sku=3DPF033#product-28780"
         },
@@ -1441,7 +1441,7 @@
           "hex": "#e8afcf",
           "sku": "3DPF234",
           "productId": "32732",
-          "inStock": true,
+          "inStock": false,
           "price": 15.99,
           "url": "https://www.gigaparts.com/bambu-lab-pla-matte-3d-printer-filament.html?sku=3DPF234#product-32732"
         },
@@ -1521,7 +1521,7 @@
           "hex": "#ae835b",
           "sku": "3DPF366",
           "productId": "33827",
-          "inStock": false,
+          "inStock": true,
           "price": 15.99,
           "url": "https://www.gigaparts.com/bambu-lab-pla-matte-3d-printer-filament.html?sku=3DPF366#product-33827"
         },
@@ -1531,7 +1531,7 @@
           "hex": "#4d3324",
           "sku": "3DPF365",
           "productId": "33828",
-          "inStock": false,
+          "inStock": true,
           "price": 15.99,
           "url": "https://www.gigaparts.com/bambu-lab-pla-matte-3d-printer-filament.html?sku=3DPF365#product-33828"
         },
@@ -1709,7 +1709,7 @@
           "hex": "#ffffff",
           "sku": "3DPF381",
           "productId": "33846",
-          "inStock": false,
+          "inStock": true,
           "price": 18.99,
           "url": "https://www.gigaparts.com/bambu-lab-pla-silk-plus-3d-printer-filament.html?sku=3DPF381#product-33846"
         },
@@ -1827,7 +1827,7 @@
           "hex": "#000000",
           "sku": "3DPF464",
           "productId": "39484",
-          "inStock": false,
+          "inStock": true,
           "price": 20.99,
           "url": "https://www.gigaparts.com/bambu-lab-pla-tough-plus-3d-printer-filament.html?sku=3DPF464#product-39484"
         }
@@ -2142,7 +2142,7 @@
           "sku": "3DPF161",
           "productId": "31853",
           "inStock": false,
-          "price": 18.99,
+          "price": 21.99,
           "url": "https://www.gigaparts.com/bambu-lab-petg-hf-3d-printer-filament.html?sku=3DPF161#product-31853"
         },
         {
@@ -2152,7 +2152,7 @@
           "sku": "3DPF164",
           "productId": "31855",
           "inStock": true,
-          "price": 18.99,
+          "price": 21.99,
           "url": "https://www.gigaparts.com/bambu-lab-petg-hf-3d-printer-filament.html?sku=3DPF164#product-31855"
         },
         {
@@ -2182,7 +2182,7 @@
           "sku": "3DPF162",
           "productId": "32123",
           "inStock": false,
-          "price": 18.99,
+          "price": 21.99,
           "url": "https://www.gigaparts.com/bambu-lab-petg-hf-3d-printer-filament.html?sku=3DPF162#product-32123"
         },
         {
@@ -2212,7 +2212,7 @@
           "sku": "3DPF270",
           "productId": "32625",
           "inStock": true,
-          "price": 18.99,
+          "price": 21.99,
           "url": "https://www.gigaparts.com/bambu-lab-petg-hf-3d-printer-filament.html?sku=3DPF270#product-32625"
         },
         {
@@ -2292,7 +2292,7 @@
           "sku": "3DPF392",
           "productId": "33812",
           "inStock": true,
-          "price": 19.99,
+          "price": 21.99,
           "url": "https://www.gigaparts.com/bambu-lab-petg-hf-3d-printer-filament.html?sku=3DPF392#product-33812"
         },
         {
@@ -2312,7 +2312,7 @@
           "sku": "3DPF391",
           "productId": "33814",
           "inStock": false,
-          "price": 19.99,
+          "price": 21.99,
           "url": "https://www.gigaparts.com/bambu-lab-petg-hf-3d-printer-filament.html?sku=3DPF391#product-33814"
         },
         {
@@ -2332,7 +2332,7 @@
           "sku": "3DPF281",
           "productId": "38236",
           "inStock": true,
-          "price": 18.99,
+          "price": 21.99,
           "url": "https://www.gigaparts.com/bambu-lab-petg-hf-3d-printer-filament.html?sku=3DPF281#product-38236"
         },
         {
@@ -2342,7 +2342,7 @@
           "sku": "3DPF425",
           "productId": "38388",
           "inStock": true,
-          "price": 18.99,
+          "price": 21.99,
           "url": "https://www.gigaparts.com/bambu-lab-petg-hf-3d-printer-filament.html?sku=3DPF425#product-38388"
         },
         {
@@ -2352,7 +2352,7 @@
           "sku": "3DPF443",
           "productId": "38565",
           "inStock": false,
-          "price": 18.99,
+          "price": 21.99,
           "url": "https://www.gigaparts.com/bambu-lab-petg-hf-3d-printer-filament.html?sku=3DPF443#product-38565"
         },
         {
@@ -2362,7 +2362,7 @@
           "sku": "3DPF444",
           "productId": "38566",
           "inStock": false,
-          "price": 19.99,
+          "price": 21.99,
           "url": "https://www.gigaparts.com/bambu-lab-petg-hf-3d-printer-filament.html?sku=3DPF444#product-38566"
         },
         {
@@ -2372,7 +2372,7 @@
           "sku": "3DPF445",
           "productId": "38567",
           "inStock": false,
-          "price": 19.99,
+          "price": 21.99,
           "url": "https://www.gigaparts.com/bambu-lab-petg-hf-3d-printer-filament.html?sku=3DPF445#product-38567"
         },
         {
@@ -2382,7 +2382,7 @@
           "sku": "3DPF459",
           "productId": "39444",
           "inStock": false,
-          "price": 18.99,
+          "price": 21.99,
           "url": "https://www.gigaparts.com/bambu-lab-petg-hf-3d-printer-filament.html?sku=3DPF459#product-39444"
         }
       ]
@@ -2555,7 +2555,7 @@
           "hex": "#2a4b91",
           "sku": "3DPF326",
           "productId": "33038",
-          "inStock": false,
+          "inStock": true,
           "price": 23.39,
           "url": "https://www.gigaparts.com/bambu-lab-tpu-for-ams-3d-printer-filament.html?sku=3DPF326#product-33038"
         },
@@ -2781,7 +2781,7 @@
           "hex": "#789d4a",
           "sku": "3DPF108",
           "productId": "28850",
-          "inStock": false,
+          "inStock": true,
           "price": 18.99,
           "url": "https://www.gigaparts.com/bambu-lab-abs-3d-printer-filament.html?sku=3DPF108#product-28850"
         },
@@ -3027,7 +3027,7 @@
           "hex": "#878787",
           "sku": "3DPF118",
           "productId": "28860",
-          "inStock": true,
+          "inStock": false,
           "price": 17.99,
           "url": "https://www.gigaparts.com/bambu-lab-asa-3d-printer-filament.html?sku=3DPF118#product-28860"
         },
@@ -3037,7 +3037,7 @@
           "hex": "#303d2a",
           "sku": "3DPF119",
           "productId": "28861",
-          "inStock": true,
+          "inStock": false,
           "price": 17.99,
           "url": "https://www.gigaparts.com/bambu-lab-asa-3d-printer-filament.html?sku=3DPF119#product-28861"
         },
@@ -3133,7 +3133,7 @@
           "hex": "#000000",
           "sku": "3DPF387",
           "productId": "33807",
-          "inStock": false,
+          "inStock": true,
           "price": 32.99,
           "url": "https://www.gigaparts.com/bambu-lab-pc-fr-3d-printer-filament.html?sku=3DPF387#product-33807"
         },
@@ -3191,7 +3191,7 @@
           "hex": "#878787",
           "sku": "3DPF179",
           "productId": "31288",
-          "inStock": false,
+          "inStock": true,
           "price": 35.99,
           "url": "https://www.gigaparts.com/bambu-lab-pa6-gf-3d-printer-filament.html?sku=3DPF179#product-31288"
         },
@@ -5967,7 +5967,7 @@
           "hex": "",
           "sku": "3DPM0422",
           "productId": "39038",
-          "inStock": true,
+          "inStock": false,
           "price": 49.99,
           "url": "https://www.gigaparts.com/polymaker-polyflex-tpu95-hf-black-1-75mm-1kg-filament-spool.html?sku=3DPM0422#product-39038"
         }
@@ -6104,203 +6104,47 @@
     "inStock": [
       {
         "brand": "Bambu",
-        "line": "PETG Basic",
-        "group": "PETG",
-        "name": "Red (1kg, Refill)",
-        "sku": "3DPF472",
-        "productId": "39455",
-        "url": "https://www.gigaparts.com/bambu-lab-petg-basic-3d-printer-filament.html?sku=3DPF472#product-39455",
-        "price": 13.99,
+        "line": "ABS",
+        "group": "ABS",
+        "name": "Olive (1kg, Spool)",
+        "sku": "3DPF108",
+        "productId": "28850",
+        "url": "https://www.gigaparts.com/bambu-lab-abs-3d-printer-filament.html?sku=3DPF108#product-28850",
+        "price": 18.99,
         "inStock": true
       },
       {
         "brand": "Bambu",
-        "line": "PETG Basic",
-        "group": "PETG",
-        "name": "Reflex Blue (1kg, Spool)",
-        "sku": "3DPF454",
-        "productId": "39445",
-        "url": "https://www.gigaparts.com/bambu-lab-petg-basic-3d-printer-filament.html?sku=3DPF454#product-39445",
-        "price": 16.99,
+        "line": "PA6 GF",
+        "group": "PA",
+        "name": "Gray (1kg, Spool)",
+        "sku": "3DPF179",
+        "productId": "31288",
+        "url": "https://www.gigaparts.com/bambu-lab-pa6-gf-3d-printer-filament.html?sku=3DPF179#product-31288",
+        "price": 35.99,
         "inStock": true
       },
       {
         "brand": "Bambu",
-        "line": "PETG Basic",
-        "group": "PETG",
-        "name": "White (1kg, Spool)",
-        "sku": "3DPF473",
-        "productId": "39456",
-        "url": "https://www.gigaparts.com/bambu-lab-petg-basic-3d-printer-filament.html?sku=3DPF473#product-39456",
-        "price": 16.99,
-        "inStock": true
-      },
-      {
-        "brand": "Bambu",
-        "line": "PLA Aero",
-        "group": "PLA",
-        "name": "White (1kg, Spool)",
-        "sku": "3DPF079",
-        "productId": "28826",
-        "url": "https://www.gigaparts.com/bambu-lab-pla-aero-3d-printer-filament.html?sku=3DPF079#product-28826",
-        "price": 26.99,
+        "line": "PC FR",
+        "group": "PC",
+        "name": "Black (1kg, Spool)",
+        "sku": "3DPF387",
+        "productId": "33807",
+        "url": "https://www.gigaparts.com/bambu-lab-pc-fr-3d-printer-filament.html?sku=3DPF387#product-33807",
+        "price": 32.99,
         "inStock": true
       },
       {
         "brand": "Bambu",
         "line": "PLA Basic",
         "group": "PLA",
-        "name": "Cocoa Brown (1kg, Spool)",
-        "sku": "3DPF358",
-        "productId": "33818",
-        "url": "https://www.gigaparts.com/bambu-lab-pla-basic-3d-printer-filament.html?sku=3DPF358#product-33818",
+        "name": "Beige (1kg, Spool)",
+        "sku": "3DPF017",
+        "productId": "28764",
+        "url": "https://www.gigaparts.com/bambu-lab-pla-basic-3d-printer-filament.html?sku=3DPF017#product-28764",
         "price": 17.99,
         "inStock": true
-      },
-      {
-        "brand": "Bambu",
-        "line": "PLA Basic",
-        "group": "PLA",
-        "name": "Gold (1kg, Refill)",
-        "sku": "3DPF223",
-        "productId": "32391",
-        "url": "https://www.gigaparts.com/bambu-lab-pla-basic-3d-printer-filament.html?sku=3DPF223#product-32391",
-        "price": 14.99,
-        "inStock": true
-      },
-      {
-        "brand": "Bambu",
-        "line": "PLA Basic",
-        "group": "PLA",
-        "name": "Sunflower Yellow (1kg, Refill)",
-        "sku": "3DPF351",
-        "productId": "33103",
-        "url": "https://www.gigaparts.com/bambu-lab-pla-basic-3d-printer-filament.html?sku=3DPF351#product-33103",
-        "price": 14.99,
-        "inStock": true
-      },
-      {
-        "brand": "Bambu",
-        "line": "PLA Basic",
-        "group": "PLA",
-        "name": "Sunflower Yellow (1kg, Spool)",
-        "sku": "3DPF361",
-        "productId": "33824",
-        "url": "https://www.gigaparts.com/bambu-lab-pla-basic-3d-printer-filament.html?sku=3DPF361#product-33824",
-        "price": 17.99,
-        "inStock": true
-      },
-      {
-        "brand": "Bambu",
-        "line": "PLA Matte",
-        "group": "PLA",
-        "name": "Dark Red (1kg, Refill)",
-        "sku": "3DPF237",
-        "productId": "32729",
-        "url": "https://www.gigaparts.com/bambu-lab-pla-matte-3d-printer-filament.html?sku=3DPF237#product-32729",
-        "price": 15.99,
-        "inStock": true
-      },
-      {
-        "brand": "Bambu",
-        "line": "PLA Matte",
-        "group": "PLA",
-        "name": "Ivory White (1kg, Spool)",
-        "sku": "3DPF040",
-        "productId": "28787",
-        "url": "https://www.gigaparts.com/bambu-lab-pla-matte-3d-printer-filament.html?sku=3DPF040#product-28787",
-        "price": 18.99,
-        "inStock": true
-      },
-      {
-        "brand": "Bambu",
-        "line": "PLA Matte",
-        "group": "PLA",
-        "name": "Marine Blue (1kg, Spool)",
-        "sku": "3DPF027",
-        "productId": "28774",
-        "url": "https://www.gigaparts.com/bambu-lab-pla-matte-3d-printer-filament.html?sku=3DPF027#product-28774",
-        "price": 18.99,
-        "inStock": true
-      },
-      {
-        "brand": "Bambu",
-        "line": "PLA Silk Multi-Color",
-        "group": "PLA",
-        "name": "Dawn Radiance (1kg, Spool)",
-        "sku": "3DPF402",
-        "productId": "35314",
-        "url": "https://www.gigaparts.com/bambu-lab-pla-silk-multi-color-3d-printer-filament.html?sku=3DPF402#product-35314",
-        "price": 24.99,
-        "inStock": true
-      },
-      {
-        "brand": "Bambu",
-        "line": "PLA Sparkle",
-        "group": "PLA",
-        "name": "Royal Purple Sparkle (1kg, Spool)",
-        "sku": "3DPF062",
-        "productId": "28809",
-        "url": "https://www.gigaparts.com/bambu-lab-pla-sparkle-3d-printer-filament.html?sku=3DPF062#product-28809",
-        "price": 24.99,
-        "inStock": true
-      },
-      {
-        "brand": "Bambu",
-        "line": "PLA Translucent",
-        "group": "PLA",
-        "name": "Blue (Spool, 1kg)",
-        "sku": "3DPF419",
-        "productId": "36441",
-        "url": "https://www.gigaparts.com/bambu-lab-pla-translucent-3d-printer-filament.html?sku=3DPF419#product-36441",
-        "price": 18.99,
-        "inStock": true
-      },
-      {
-        "brand": "Bambu",
-        "line": "PLA Wood",
-        "group": "PLA",
-        "name": "Classic Birch (1kg, Spool)",
-        "sku": "3DPF316",
-        "productId": "33105",
-        "url": "https://www.gigaparts.com/bambu-lab-pla-wood-3d-printer-filament.html?sku=3DPF316#product-33105",
-        "price": 24.99,
-        "inStock": true
-      },
-      {
-        "brand": "Bambu",
-        "line": "PLA Wood",
-        "group": "PLA",
-        "name": "Rosewood (1kg, Spool)",
-        "sku": "3DPF318",
-        "productId": "33074",
-        "url": "https://www.gigaparts.com/bambu-lab-pla-wood-3d-printer-filament.html?sku=3DPF318#product-33074",
-        "price": 24.99,
-        "inStock": true
-      },
-      {
-        "brand": "Bambu",
-        "line": "PLA Wood",
-        "group": "PLA",
-        "name": "White Oak (1kg, Spool)",
-        "sku": "3DPF315",
-        "productId": "33084",
-        "url": "https://www.gigaparts.com/bambu-lab-pla-wood-3d-printer-filament.html?sku=3DPF315#product-33084",
-        "price": 24.99,
-        "inStock": true
-      }
-    ],
-    "outOfStock": [
-      {
-        "brand": "Bambu",
-        "line": "PETG Basic",
-        "group": "PETG",
-        "name": "Red (1kg, Spool)",
-        "sku": "3DPF471",
-        "productId": "39454",
-        "url": "https://www.gigaparts.com/bambu-lab-petg-basic-3d-printer-filament.html?sku=3DPF471#product-39454",
-        "price": 16.99,
-        "inStock": false
       },
       {
         "brand": "Bambu",
@@ -6311,17 +6155,140 @@
         "productId": "32369",
         "url": "https://www.gigaparts.com/bambu-lab-pla-basic-3d-printer-filament.html?sku=3DPF221#product-32369",
         "price": 14.99,
+        "inStock": true
+      },
+      {
+        "brand": "Bambu",
+        "line": "PLA Basic",
+        "group": "PLA",
+        "name": "Mistletoe Green (1kg, Refill)",
+        "sku": "3DPF212",
+        "productId": "32644",
+        "url": "https://www.gigaparts.com/bambu-lab-pla-basic-3d-printer-filament.html?sku=3DPF212#product-32644",
+        "price": 14.99,
+        "inStock": true
+      },
+      {
+        "brand": "Bambu",
+        "line": "PLA Matte",
+        "group": "PLA",
+        "name": "Caramel (1kg, Refill)",
+        "sku": "3DPF366",
+        "productId": "33827",
+        "url": "https://www.gigaparts.com/bambu-lab-pla-matte-3d-printer-filament.html?sku=3DPF366#product-33827",
+        "price": 15.99,
+        "inStock": true
+      },
+      {
+        "brand": "Bambu",
+        "line": "PLA Matte",
+        "group": "PLA",
+        "name": "Charcoal (1kg, Spool)",
+        "sku": "3DPF033",
+        "productId": "28780",
+        "url": "https://www.gigaparts.com/bambu-lab-pla-matte-3d-printer-filament.html?sku=3DPF033#product-28780",
+        "price": 18.99,
+        "inStock": true
+      },
+      {
+        "brand": "Bambu",
+        "line": "PLA Matte",
+        "group": "PLA",
+        "name": "Dark Chocolate (1kg, Refill)",
+        "sku": "3DPF365",
+        "productId": "33828",
+        "url": "https://www.gigaparts.com/bambu-lab-pla-matte-3d-printer-filament.html?sku=3DPF365#product-33828",
+        "price": 15.99,
+        "inStock": true
+      },
+      {
+        "brand": "Bambu",
+        "line": "PLA Silk+",
+        "group": "PLA",
+        "name": "White (1kg, Spool)",
+        "sku": "3DPF381",
+        "productId": "33846",
+        "url": "https://www.gigaparts.com/bambu-lab-pla-silk-plus-3d-printer-filament.html?sku=3DPF381#product-33846",
+        "price": 18.99,
+        "inStock": true
+      },
+      {
+        "brand": "Bambu",
+        "line": "PLA Tough+",
+        "group": "PLA",
+        "name": "Black (Refill, 1kg)",
+        "sku": "3DPF464",
+        "productId": "39484",
+        "url": "https://www.gigaparts.com/bambu-lab-pla-tough-plus-3d-printer-filament.html?sku=3DPF464#product-39484",
+        "price": 20.99,
+        "inStock": true
+      },
+      {
+        "brand": "Bambu",
+        "line": "TPU for AMS",
+        "group": "TPU",
+        "name": "Blue (1kg, Spool)",
+        "sku": "3DPF326",
+        "productId": "33038",
+        "url": "https://www.gigaparts.com/bambu-lab-tpu-for-ams-3d-printer-filament.html?sku=3DPF326#product-33038",
+        "price": 23.39,
+        "inStock": true
+      }
+    ],
+    "outOfStock": [
+      {
+        "brand": "Bambu",
+        "line": "ASA",
+        "group": "ASA",
+        "name": "Gray (1kg, Spool)",
+        "sku": "3DPF118",
+        "productId": "28860",
+        "url": "https://www.gigaparts.com/bambu-lab-asa-3d-printer-filament.html?sku=3DPF118#product-28860",
+        "price": 17.99,
+        "inStock": false
+      },
+      {
+        "brand": "Bambu",
+        "line": "ASA",
+        "group": "ASA",
+        "name": "Green (1kg, Spool)",
+        "sku": "3DPF119",
+        "productId": "28861",
+        "url": "https://www.gigaparts.com/bambu-lab-asa-3d-printer-filament.html?sku=3DPF119#product-28861",
+        "price": 17.99,
+        "inStock": false
+      },
+      {
+        "brand": "Bambu",
+        "line": "PLA Matte",
+        "group": "PLA",
+        "name": "Sakura Pink (1kg, Refill)",
+        "sku": "3DPF234",
+        "productId": "32732",
+        "url": "https://www.gigaparts.com/bambu-lab-pla-matte-3d-printer-filament.html?sku=3DPF234#product-32732",
+        "price": 15.99,
+        "inStock": false
+      },
+      {
+        "brand": "Bambu",
+        "line": "PLA Silk Multi-Color",
+        "group": "PLA",
+        "name": "Blue Hawaii (Blue-Green) (1kg, Spool)",
+        "sku": "3DPF057",
+        "productId": "28804",
+        "url": "https://www.gigaparts.com/bambu-lab-pla-silk-multi-color-3d-printer-filament.html?sku=3DPF057#product-28804",
+        "price": 24.99,
         "inStock": false
       },
       {
         "brand": "Polymaker",
-        "line": "Panchroma Starlight PLA",
-        "group": "PLA",
-        "name": "Mars (Spool, 1kg)",
-        "sku": "3DPM0017",
-        "productId": "38420",
-        "url": "https://www.gigaparts.com/polymaker-panchroma-starlight-pla-3d-printer-filament.html?sku=3DPM0017#product-38420",
-        "price": 29.99,
+        "line": "PolyFlex TPU95-HF Black 1.75mm 1kg Filament Spool",
+        "group": "TPU",
+        "name": "Default",
+        "sku": "3DPM0422",
+        "productId": "39038",
+        "url": "https://www.gigaparts.com/polymaker-polyflex-tpu95-hf-black-1-75mm-1kg-filament-spool.html?sku=3DPM0422#product-39038",
+        "price": 49.99,
         "inStock": false
       }
     ]
