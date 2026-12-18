@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-18T01:27:26+00:00",
-  "previousUpdatedAt": "2026-12-17T21:10:30+00:00",
+  "updatedAt": "2026-12-18T08:04:42+00:00",
+  "previousUpdatedAt": "2026-12-18T01:27:26+00:00",
   "source": "https://www.gigaparts.com",
   "lines": [
     {
@@ -4805,7 +4805,7 @@
           "hex": "#302e30",
           "sku": "3DPM0189",
           "productId": "39152",
-          "inStock": true,
+          "inStock": false,
           "price": 19.99,
           "url": "https://www.gigaparts.com/polymaker-panchroma-satin-pla-3d-printer-filament.html?sku=3DPM0189#product-39152"
         }
@@ -6264,14 +6264,14 @@
     "inStock": [],
     "outOfStock": [
       {
-        "brand": "Bambu",
-        "line": "PLA Silk+",
+        "brand": "Polymaker",
+        "line": "Panchroma Satin PLA",
         "group": "PLA",
-        "name": "Gold (1kg, Spool)",
-        "sku": "3DPF383",
-        "productId": "33839",
-        "url": "https://www.gigaparts.com/bambu-lab-pla-silk-plus-3d-printer-filament.html?sku=3DPF383#product-33839",
-        "price": 18.99,
+        "name": "Satin Black (Spool, 1kg)",
+        "sku": "3DPM0189",
+        "productId": "39152",
+        "url": "https://www.gigaparts.com/polymaker-panchroma-satin-pla-3d-printer-filament.html?sku=3DPM0189#product-39152",
+        "price": 19.99,
         "inStock": false
       }
     ]
