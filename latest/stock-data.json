@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-19T10:41:40+00:00",
-  "previousUpdatedAt": "2026-12-19T04:59:00+00:00",
+  "updatedAt": "2026-12-19T15:51:37+00:00",
+  "previousUpdatedAt": "2026-12-19T10:41:40+00:00",
   "source": "https://www.gigaparts.com",
   "lines": [
     {
@@ -6252,19 +6252,7 @@
   ],
   "changes": {
     "inStock": [],
-    "outOfStock": [
-      {
-        "brand": "Bambu",
-        "line": "PLA Sparkle",
-        "group": "PLA",
-        "name": "Onyx Black Sparkle (1kg, Spool)",
-        "sku": "3DPF065",
-        "productId": "28812",
-        "url": "https://www.gigaparts.com/bambu-lab-pla-sparkle-3d-printer-filament.html?sku=3DPF065#product-28812",
-        "price": 24.99,
-        "inStock": false
-      }
-    ]
+    "outOfStock": []
   },
   "errors": []
 }
