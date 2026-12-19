@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-19T04:59:00+00:00",
-  "previousUpdatedAt": "2026-12-18T23:37:23+00:00",
+  "updatedAt": "2026-12-19T10:41:40+00:00",
+  "previousUpdatedAt": "2026-12-19T04:59:00+00:00",
   "source": "https://www.gigaparts.com",
   "lines": [
     {
@@ -747,7 +747,7 @@
           "hex": "#2d2b28",
           "sku": "3DPF065",
           "productId": "28812",
-          "inStock": true,
+          "inStock": false,
           "price": 24.99,
           "url": "https://www.gigaparts.com/bambu-lab-pla-sparkle-3d-printer-filament.html?sku=3DPF065#product-28812"
         },
@@ -6255,24 +6255,13 @@
     "outOfStock": [
       {
         "brand": "Bambu",
-        "line": "ABS",
-        "group": "ABS",
-        "name": "Red (1kg, Refill)",
-        "sku": "3DPF250",
-        "productId": "32723",
-        "url": "https://www.gigaparts.com/bambu-lab-abs-3d-printer-filament.html?sku=3DPF250#product-32723",
-        "price": 15.99,
-        "inStock": false
-      },
-      {
-        "brand": "Bambu",
-        "line": "PLA Matte",
+        "line": "PLA Sparkle",
         "group": "PLA",
-        "name": "Charcoal (1kg, Spool)",
-        "sku": "3DPF033",
-        "productId": "28780",
-        "url": "https://www.gigaparts.com/bambu-lab-pla-matte-3d-printer-filament.html?sku=3DPF033#product-28780",
-        "price": 18.99,
+        "name": "Onyx Black Sparkle (1kg, Spool)",
+        "sku": "3DPF065",
+        "productId": "28812",
+        "url": "https://www.gigaparts.com/bambu-lab-pla-sparkle-3d-printer-filament.html?sku=3DPF065#product-28812",
+        "price": 24.99,
         "inStock": false
       }
     ]
