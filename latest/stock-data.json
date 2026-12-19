@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-18T23:37:23+00:00",
-  "previousUpdatedAt": "2026-12-18T19:43:08+00:00",
+  "updatedAt": "2026-12-19T04:59:00+00:00",
+  "previousUpdatedAt": "2026-12-18T23:37:23+00:00",
   "source": "https://www.gigaparts.com",
   "lines": [
     {
@@ -1301,7 +1301,7 @@
           "hex": "#000000",
           "sku": "3DPF033",
           "productId": "28780",
-          "inStock": true,
+          "inStock": false,
           "price": 18.99,
           "url": "https://www.gigaparts.com/bambu-lab-pla-matte-3d-printer-filament.html?sku=3DPF033#product-28780"
         },
@@ -2881,7 +2881,7 @@
           "hex": "#e8102d",
           "sku": "3DPF250",
           "productId": "32723",
-          "inStock": true,
+          "inStock": false,
           "price": 15.99,
           "url": "https://www.gigaparts.com/bambu-lab-abs-3d-printer-filament.html?sku=3DPF250#product-32723"
         },
@@ -5842,24 +5842,14 @@
       "url": "https://www.gigaparts.com/polymaker-polymax-petg-3d-printer-filament.html",
       "items": [
         {
-          "name": "Black (Spool, 750g)",
-          "color": "Black",
-          "hex": "#050005",
-          "sku": "3DPM0379",
-          "productId": "38527",
+          "name": "Default",
+          "color": "",
+          "hex": "",
+          "sku": "3DP-PM-PM-PETG",
+          "productId": "38557",
           "inStock": false,
-          "price": 29.99,
-          "url": "https://www.gigaparts.com/polymaker-polymax-petg-3d-printer-filament.html?sku=3DPM0379#product-38527"
-        },
-        {
-          "name": "White (Spool, 750g)",
-          "color": "White",
-          "hex": "#ebf7ff",
-          "sku": "3DPM0380",
-          "productId": "38528",
-          "inStock": true,
-          "price": 24.99,
-          "url": "https://www.gigaparts.com/polymaker-polymax-petg-3d-printer-filament.html?sku=3DPM0380#product-38528"
+          "price": 0.0,
+          "url": "https://www.gigaparts.com/polymaker-polymax-petg-3d-printer-filament.html?sku=3DP-PM-PM-PETG#product-38557"
         }
       ]
     },
@@ -6262,7 +6252,30 @@
   ],
   "changes": {
     "inStock": [],
-    "outOfStock": []
+    "outOfStock": [
+      {
+        "brand": "Bambu",
+        "line": "ABS",
+        "group": "ABS",
+        "name": "Red (1kg, Refill)",
+        "sku": "3DPF250",
+        "productId": "32723",
+        "url": "https://www.gigaparts.com/bambu-lab-abs-3d-printer-filament.html?sku=3DPF250#product-32723",
+        "price": 15.99,
+        "inStock": false
+      },
+      {
+        "brand": "Bambu",
+        "line": "PLA Matte",
+        "group": "PLA",
+        "name": "Charcoal (1kg, Spool)",
+        "sku": "3DPF033",
+        "productId": "28780",
+        "url": "https://www.gigaparts.com/bambu-lab-pla-matte-3d-printer-filament.html?sku=3DPF033#product-28780",
+        "price": 18.99,
+        "inStock": false
+      }
+    ]
   },
   "errors": []
 }
