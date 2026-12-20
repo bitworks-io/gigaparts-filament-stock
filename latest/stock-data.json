@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-20T01:51:05+00:00",
-  "previousUpdatedAt": "2026-12-19T22:58:09+00:00",
+  "updatedAt": "2026-12-20T07:58:02+00:00",
+  "previousUpdatedAt": "2026-12-20T01:51:05+00:00",
   "source": "https://www.gigaparts.com",
   "lines": [
     {
@@ -5287,7 +5287,7 @@
           "hex": "",
           "sku": "3DPM0144",
           "productId": "39136",
-          "inStock": true,
+          "inStock": false,
           "price": 22.99,
           "url": "https://www.gigaparts.com/polymaker-panchroma-gradient-matte-pla-3d-printer-filament.html?sku=3DPM0144#product-39136"
         },
@@ -6254,14 +6254,14 @@
     "inStock": [],
     "outOfStock": [
       {
-        "brand": "Bambu",
-        "line": "PLA Basic",
+        "brand": "Polymaker",
+        "line": "Panchroma Gradient Matte PLA",
         "group": "PLA",
-        "name": "Sunflower Yellow (1kg, Spool)",
-        "sku": "3DPF361",
-        "productId": "33824",
-        "url": "https://www.gigaparts.com/bambu-lab-pla-basic-3d-printer-filament.html?sku=3DPF361#product-33824",
-        "price": 17.99,
+        "name": "Wood (Spool, 1kg)",
+        "sku": "3DPM0144",
+        "productId": "39136",
+        "url": "https://www.gigaparts.com/polymaker-panchroma-gradient-matte-pla-3d-printer-filament.html?sku=3DPM0144#product-39136",
+        "price": 22.99,
         "inStock": false
       }
     ]
