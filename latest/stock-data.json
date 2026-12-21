@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-21T05:22:58+00:00",
-  "previousUpdatedAt": "2026-12-20T23:26:43+00:00",
+  "updatedAt": "2026-12-21T14:58:14+00:00",
+  "previousUpdatedAt": "2026-12-21T05:22:58+00:00",
   "source": "https://www.gigaparts.com",
   "lines": [
     {
@@ -75,7 +75,7 @@
           "hex": "#9d422c",
           "sku": "3DPF016",
           "productId": "28763",
-          "inStock": true,
+          "inStock": false,
           "price": 17.99,
           "url": "https://www.gigaparts.com/bambu-lab-pla-basic-3d-printer-filament.html?sku=3DPF016#product-28763"
         },
@@ -455,7 +455,7 @@
           "hex": "#6f4e34",
           "sku": "3DPF358",
           "productId": "33818",
-          "inStock": true,
+          "inStock": false,
           "price": 17.99,
           "url": "https://www.gigaparts.com/bambu-lab-pla-basic-3d-printer-filament.html?sku=3DPF358#product-33818"
         },
@@ -6257,22 +6257,22 @@
         "brand": "Bambu",
         "line": "PLA Basic",
         "group": "PLA",
-        "name": "Pink (1kg, Spool)",
-        "sku": "3DPF018",
-        "productId": "28765",
-        "url": "https://www.gigaparts.com/bambu-lab-pla-basic-3d-printer-filament.html?sku=3DPF018#product-28765",
+        "name": "Brown (1kg, Spool)",
+        "sku": "3DPF016",
+        "productId": "28763",
+        "url": "https://www.gigaparts.com/bambu-lab-pla-basic-3d-printer-filament.html?sku=3DPF016#product-28763",
         "price": 17.99,
         "inStock": false
       },
       {
         "brand": "Bambu",
-        "line": "PLA Silk+",
+        "line": "PLA Basic",
         "group": "PLA",
-        "name": "Rose Gold (1kg, Spool)",
-        "sku": "3DPF379",
-        "productId": "33843",
-        "url": "https://www.gigaparts.com/bambu-lab-pla-silk-plus-3d-printer-filament.html?sku=3DPF379#product-33843",
-        "price": 18.99,
+        "name": "Cocoa Brown (1kg, Spool)",
+        "sku": "3DPF358",
+        "productId": "33818",
+        "url": "https://www.gigaparts.com/bambu-lab-pla-basic-3d-printer-filament.html?sku=3DPF358#product-33818",
+        "price": 17.99,
         "inStock": false
       }
     ]
