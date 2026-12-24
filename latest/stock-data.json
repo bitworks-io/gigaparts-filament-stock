@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-24T10:09:11+00:00",
-  "previousUpdatedAt": "2026-12-24T02:29:45+00:00",
+  "updatedAt": "2026-12-24T17:40:50+00:00",
+  "previousUpdatedAt": "2026-12-24T10:09:11+00:00",
   "source": "https://www.gigaparts.com",
   "lines": [
     {
@@ -621,7 +621,7 @@
           "hex": "#00ae43",
           "sku": "3DPF082",
           "productId": "28829",
-          "inStock": true,
+          "inStock": false,
           "price": 24.99,
           "url": "https://www.gigaparts.com/bambu-lab-pla-glow-3d-printer-filament.html?sku=3DPF082#product-28829"
         },
@@ -669,7 +669,7 @@
           "hex": "#43403d",
           "sku": "3DPF044",
           "productId": "28791",
-          "inStock": true,
+          "inStock": false,
           "price": 24.99,
           "url": "https://www.gigaparts.com/bambu-lab-pla-metal-3d-printer-filament.html?sku=3DPF044#product-28791"
         },
@@ -6252,7 +6252,30 @@
   ],
   "changes": {
     "inStock": [],
-    "outOfStock": []
+    "outOfStock": [
+      {
+        "brand": "Bambu",
+        "line": "PLA Glow",
+        "group": "PLA",
+        "name": "Bambu Green (1kg, Spool)",
+        "sku": "3DPF082",
+        "productId": "28829",
+        "url": "https://www.gigaparts.com/bambu-lab-pla-glow-3d-printer-filament.html?sku=3DPF082#product-28829",
+        "price": 24.99,
+        "inStock": false
+      },
+      {
+        "brand": "Bambu",
+        "line": "PLA Metal",
+        "group": "PLA",
+        "name": "Iron Gray Metallic (1kg, Spool)",
+        "sku": "3DPF044",
+        "productId": "28791",
+        "url": "https://www.gigaparts.com/bambu-lab-pla-metal-3d-printer-filament.html?sku=3DPF044#product-28791",
+        "price": 24.99,
+        "inStock": false
+      }
+    ]
   },
   "errors": []
 }
