@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-26T09:47:06+00:00",
-  "previousUpdatedAt": "2026-12-26T02:55:43+00:00",
+  "updatedAt": "2026-12-26T16:17:22+00:00",
+  "previousUpdatedAt": "2026-12-26T09:47:06+00:00",
   "source": "https://www.gigaparts.com",
   "lines": [
     {
@@ -1521,7 +1521,7 @@
           "hex": "#ae835b",
           "sku": "3DPF366",
           "productId": "33827",
-          "inStock": false,
+          "inStock": true,
           "price": 15.99,
           "url": "https://www.gigaparts.com/bambu-lab-pla-matte-3d-printer-filament.html?sku=3DPF366#product-33827"
         },
@@ -5317,7 +5317,7 @@
           "hex": "",
           "sku": "3DPM0147",
           "productId": "39139",
-          "inStock": true,
+          "inStock": false,
           "price": 24.99,
           "url": "https://www.gigaparts.com/polymaker-panchroma-gradient-matte-pla-3d-printer-filament.html?sku=3DPM0147#product-39139"
         },
@@ -6251,8 +6251,7 @@
     }
   ],
   "changes": {
-    "inStock": [],
-    "outOfStock": [
+    "inStock": [
       {
         "brand": "Bambu",
         "line": "PLA Matte",
@@ -6262,6 +6261,19 @@
         "productId": "33827",
         "url": "https://www.gigaparts.com/bambu-lab-pla-matte-3d-printer-filament.html?sku=3DPF366#product-33827",
         "price": 15.99,
+        "inStock": true
+      }
+    ],
+    "outOfStock": [
+      {
+        "brand": "Polymaker",
+        "line": "Panchroma Gradient Matte PLA",
+        "group": "PLA",
+        "name": "Spring (Spool, 1kg)",
+        "sku": "3DPM0147",
+        "productId": "39139",
+        "url": "https://www.gigaparts.com/polymaker-panchroma-gradient-matte-pla-3d-printer-filament.html?sku=3DPM0147#product-39139",
+        "price": 24.99,
         "inStock": false
       }
     ]
