@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2027-01-01T16:39:40+00:00",
-  "previousUpdatedAt": "2027-01-01T08:06:46+00:00",
+  "updatedAt": "2027-01-01T22:40:50+00:00",
+  "previousUpdatedAt": "2027-01-01T16:39:40+00:00",
   "source": "https://www.gigaparts.com",
   "lines": [
     {
@@ -455,7 +455,7 @@
           "hex": "#6f4e34",
           "sku": "3DPF358",
           "productId": "33818",
-          "inStock": true,
+          "inStock": false,
           "price": 17.99,
           "url": "https://www.gigaparts.com/bambu-lab-pla-basic-3d-printer-filament.html?sku=3DPF358#product-33818"
         },
@@ -621,7 +621,7 @@
           "hex": "#00ae43",
           "sku": "3DPF082",
           "productId": "28829",
-          "inStock": true,
+          "inStock": false,
           "price": 24.99,
           "url": "https://www.gigaparts.com/bambu-lab-pla-glow-3d-printer-filament.html?sku=3DPF082#product-28829"
         },
@@ -3409,7 +3409,7 @@
           "hex": "#487ba2",
           "sku": "3DPM0254",
           "productId": "38482",
-          "inStock": true,
+          "inStock": false,
           "price": 19.99,
           "url": "https://www.gigaparts.com/polymaker-panchroma-basic-pla-3d-printer-filament.html?sku=3DPM0254#product-38482"
         },
@@ -4203,7 +4203,7 @@
           "hex": "#60ad70",
           "sku": "3DPM0110",
           "productId": "39102",
-          "inStock": true,
+          "inStock": false,
           "price": 19.99,
           "url": "https://www.gigaparts.com/polymaker-panchroma-matte-pla-3d-printer-filament.html?sku=3DPM0110#product-39102"
         },
@@ -4373,7 +4373,7 @@
           "hex": "#adb4e6",
           "sku": "3DPM0127",
           "productId": "39119",
-          "inStock": true,
+          "inStock": false,
           "price": 19.99,
           "url": "https://www.gigaparts.com/polymaker-panchroma-matte-pla-3d-printer-filament.html?sku=3DPM0127#product-39119"
         },
@@ -6251,20 +6251,64 @@
     }
   ],
   "changes": {
-    "inStock": [
+    "inStock": [],
+    "outOfStock": [
       {
         "brand": "Bambu",
         "line": "PLA Basic",
         "group": "PLA",
-        "name": "Brown (1kg, Spool)",
-        "sku": "3DPF016",
-        "productId": "28763",
-        "url": "https://www.gigaparts.com/bambu-lab-pla-basic-3d-printer-filament.html?sku=3DPF016#product-28763",
+        "name": "Cocoa Brown (1kg, Spool)",
+        "sku": "3DPF358",
+        "productId": "33818",
+        "url": "https://www.gigaparts.com/bambu-lab-pla-basic-3d-printer-filament.html?sku=3DPF358#product-33818",
         "price": 17.99,
-        "inStock": true
+        "inStock": false
+      },
+      {
+        "brand": "Bambu",
+        "line": "PLA Glow",
+        "group": "PLA",
+        "name": "Bambu Green (1kg, Spool)",
+        "sku": "3DPF082",
+        "productId": "28829",
+        "url": "https://www.gigaparts.com/bambu-lab-pla-glow-3d-printer-filament.html?sku=3DPF082#product-28829",
+        "price": 24.99,
+        "inStock": false
+      },
+      {
+        "brand": "Polymaker",
+        "line": "Panchroma Basic PLA",
+        "group": "PLA",
+        "name": "Stone Blue (Spool, 1kg)",
+        "sku": "3DPM0254",
+        "productId": "38482",
+        "url": "https://www.gigaparts.com/polymaker-panchroma-basic-pla-3d-printer-filament.html?sku=3DPM0254#product-38482",
+        "price": 19.99,
+        "inStock": false
+      },
+      {
+        "brand": "Polymaker",
+        "line": "Panchroma Matte PLA",
+        "group": "PLA",
+        "name": "Forest Green (Spool, 1kg)",
+        "sku": "3DPM0110",
+        "productId": "39102",
+        "url": "https://www.gigaparts.com/polymaker-panchroma-matte-pla-3d-printer-filament.html?sku=3DPM0110#product-39102",
+        "price": 19.99,
+        "inStock": false
+      },
+      {
+        "brand": "Polymaker",
+        "line": "Panchroma Matte PLA",
+        "group": "PLA",
+        "name": "Periwinkle (Spool, 1kg)",
+        "sku": "3DPM0127",
+        "productId": "39119",
+        "url": "https://www.gigaparts.com/polymaker-panchroma-matte-pla-3d-printer-filament.html?sku=3DPM0127#product-39119",
+        "price": 19.99,
+        "inStock": false
       }
-    ],
-    "outOfStock": []
+    ]
   },
   "errors": []
 }
