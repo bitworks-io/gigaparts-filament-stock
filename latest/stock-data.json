@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2027-01-01T08:06:46+00:00",
-  "previousUpdatedAt": "2027-01-01T00:22:29+00:00",
+  "updatedAt": "2027-01-01T16:39:40+00:00",
+  "previousUpdatedAt": "2027-01-01T08:06:46+00:00",
   "source": "https://www.gigaparts.com",
   "lines": [
     {
@@ -75,7 +75,7 @@
           "hex": "#9d422c",
           "sku": "3DPF016",
           "productId": "28763",
-          "inStock": false,
+          "inStock": true,
           "price": 17.99,
           "url": "https://www.gigaparts.com/bambu-lab-pla-basic-3d-printer-filament.html?sku=3DPF016#product-28763"
         },
@@ -6251,7 +6251,19 @@
     }
   ],
   "changes": {
-    "inStock": [],
+    "inStock": [
+      {
+        "brand": "Bambu",
+        "line": "PLA Basic",
+        "group": "PLA",
+        "name": "Brown (1kg, Spool)",
+        "sku": "3DPF016",
+        "productId": "28763",
+        "url": "https://www.gigaparts.com/bambu-lab-pla-basic-3d-printer-filament.html?sku=3DPF016#product-28763",
+        "price": 17.99,
+        "inStock": true
+      }
+    ],
     "outOfStock": []
   },
   "errors": []
