@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2027-01-02T03:22:45+00:00",
-  "previousUpdatedAt": "2027-01-01T22:40:50+00:00",
+  "updatedAt": "2027-01-02T11:21:20+00:00",
+  "previousUpdatedAt": "2027-01-02T03:22:45+00:00",
   "source": "https://www.gigaparts.com",
   "lines": [
     {
@@ -6252,63 +6252,7 @@
   ],
   "changes": {
     "inStock": [],
-    "outOfStock": [
-      {
-        "brand": "Bambu",
-        "line": "PLA Basic",
-        "group": "PLA",
-        "name": "Brown (1kg, Spool)",
-        "sku": "3DPF016",
-        "productId": "28763",
-        "url": "https://www.gigaparts.com/bambu-lab-pla-basic-3d-printer-filament.html?sku=3DPF016#product-28763",
-        "price": 17.99,
-        "inStock": false
-      },
-      {
-        "brand": "Bambu",
-        "line": "PLA Basic Gradient",
-        "group": "PLA",
-        "name": "Arctic Whisper (1kg, Spool)",
-        "sku": "3DPF011",
-        "productId": "28758",
-        "url": "https://www.gigaparts.com/bambu-lab-pla-basic-gradient-3d-printer-filament.html?sku=3DPF011#product-28758",
-        "price": 24.99,
-        "inStock": false
-      },
-      {
-        "brand": "Bambu",
-        "line": "PLA Matte",
-        "group": "PLA",
-        "name": "Ash Gray (1kg, Spool)",
-        "sku": "3DPF030",
-        "productId": "28777",
-        "url": "https://www.gigaparts.com/bambu-lab-pla-matte-3d-printer-filament.html?sku=3DPF030#product-28777",
-        "price": 18.99,
-        "inStock": false
-      },
-      {
-        "brand": "Bambu",
-        "line": "PLA Wood",
-        "group": "PLA",
-        "name": "Classic Birch (1kg, Spool)",
-        "sku": "3DPF316",
-        "productId": "33105",
-        "url": "https://www.gigaparts.com/bambu-lab-pla-wood-3d-printer-filament.html?sku=3DPF316#product-33105",
-        "price": 24.99,
-        "inStock": false
-      },
-      {
-        "brand": "Bambu",
-        "line": "TPU 95A HF",
-        "group": "TPU",
-        "name": "Black (1kg, Spool)",
-        "sku": "3DPF188",
-        "productId": "28904",
-        "url": "https://www.gigaparts.com/bambu-lab-tpu-95a-hf-3d-printer-filament.html?sku=3DPF188#product-28904",
-        "price": 25.19,
-        "inStock": false
-      }
-    ]
+    "outOfStock": []
   },
   "errors": []
 }
